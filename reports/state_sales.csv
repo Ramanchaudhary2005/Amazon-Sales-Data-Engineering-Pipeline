@@ -1,0 +1,49 @@
+ship_state,ship_country,total_orders,total_items_sold,total_revenue
+Maharashtra,In,19606,17895.0,10638877.0
+Karnataka,In,15255,13972.0,8458543.0
+Uttar Pradesh,In,9583,8541.0,5414332.0
+Telangana,In,9690,8742.0,5286062.0
+Tamil Nadu,In,9804,8908.0,5020920.0
+Delhi,In,6177,5619.0,3496369.0
+Kerala,In,5742,5067.0,2910272.0
+West Bengal,In,5390,4794.0,2822997.0
+Andhra Pradesh,In,4634,4094.0,2419240.0
+Haryana,In,3916,3613.0,2317825.0
+Gujarat,In,3911,3606.0,2131565.0
+Rajasthan,In,2350,2094.0,1366778.0
+Madhya Pradesh,In,2246,1995.0,1258240.0
+Bihar,In,1936,1717.0,1130842.0
+Odisha,In,1922,1713.0,1076911.0
+Punjab,In,1717,1560.0,970731.0
+Assam,In,1544,1371.0,813879.0
+Uttarakhand,In,1424,1267.0,785104.0
+Jharkhand,In,1314,1153.0,724283.0
+Goa,In,1030,950.0,530391.0
+Chhattisgarh,In,842,761.0,471452.0
+Himachal Pradesh,In,719,610.0,390445.0
+Jammu & Kashmir,In,639,558.0,356001.0
+Manipur,In,270,253.0,177218.0
+Chandigarh,In,298,271.0,167492.0
+Puducherry,In,281,242.0,135363.0
+Andaman & Nicobar,In,231,200.0,118291.0
+Sikkim,In,192,169.0,115480.0
+Nagaland,In,158,149.0,107273.0
+Meghalaya,In,184,161.0,88695.0
+Tripura,In,135,120.0,73589.0
+Arunachal Pradesh,In,122,112.0,70292.0
+New Delhi,In,71,64.0,39900.0
+Mizoram,In,68,63.0,32002.0
+Ladakh,In,41,38.0,31216.0
+Dadra And Nagar,In,53,45.0,28601.0
+Unknown,Unknown,24,21.0,10131.0
+Lakshadweep,In,4,3.0,2441.0
+Orissa,In,3,3.0,1737.0
+Rj,In,2,2.0,1040.0
+Rajsthan,In,2,2.0,964.0
+Nl,In,2,2.0,961.0
+Punjab/Mohali/Zirakpur,In,1,1.0,568.0
+Pondicherry,In,1,1.0,529.0
+Ar,In,1,1.0,493.0
+Pb,In,1,1.0,399.0
+Rajshthan,In,1,1.0,0.0
+Apo,In,1,0.0,0.0
